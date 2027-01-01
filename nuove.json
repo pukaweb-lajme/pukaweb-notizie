@@ -1,163 +1,38 @@
 {
-  "notizie": [
-    {
-      "categoria": "Albania",
-      "data": "2027-01-01",
-      "titolo": "Tirana, tensione alla protesta nella notte di Capodanno",
-      "testo": "La protesta contro il governo nella notte di Capodanno a Tirana ha avuto momenti di tensione davanti alla sede del primo ministro. I manifestanti si erano riuniti in piazza Skanderbeg, dove altri cittadini festeggiavano il 2027, e la polizia aveva formato un cordone per separare i due gruppi. Dopo la mezzanotte il corteo si è spostato verso gli uffici del premier. Alcuni partecipanti hanno lanciato fuochi d'artificio e la polizia ha risposto con un mezzo che spruzzava acqua. Il direttore della polizia di Tirana, Oliger Torba, ha parlato di sette persone portate in commissariato. Secondo i media albanesi, sei persone sono state ferite da oggetti pirotecnici. La polizia è intervenuta per disperdere la folla e liberare il viale davanti all'edificio.",
-      "titoloSq": "Tiranë, tensione në protestën e natës së Vitit të Ri",
-      "testoSq": "Protesta kundër qeverisë në natën e Vitit të Ri në Tiranë pati momente tensioni para selisë së kryeministrit. Protestuesit ishin mbledhur në sheshin Skënderbej, ku qytetarë të tjerë festonin ardhjen e vitit 2027, dhe policia kishte vendosur kordon për t'i ndarë dy grupet. Pas mesnate ata u zhvendosën drejt Kryeministrisë. Disa pjesëmarrës hodhën fishekzjarrë dhe policia u përgjigj me autobot që spërkaste ujë. Drejtori i Policisë së Tiranës, Oliger Torba, foli për shtatë persona të shoqëruar në komisariat. Sipas mediave shqiptare, gjashtë persona u lënduan nga mjete piroteknike. Policia ndërhyri për të shpërndarë turmën dhe për të liruar bulevardin para godinës.",
-      "fonte": "JavaNews",
-      "link": "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/",
-      "foto": "tirana"
-    },
-    {
-      "categoria": "Kosovo",
-      "data": "2027-01-01",
-      "titolo": "Pristina, dieci feriti in ospedale nella notte di Capodanno",
-      "testo": "Dieci persone sono arrivate dopo la mezzanotte al pronto soccorso del Centro clinico universitario di Pristina. Nove erano state ferite dai fuochi d'artificio e una da un proiettile vagante. Lo ha detto il direttore della clinica d'emergenza, Naser Syla. Tra i feriti dai fuochi, uno ha lesioni più gravi; gli altri otto hanno avuto ferite leggere e sono stati curati e mandati a casa. Anche la persona colpita dal proiettile è fuori pericolo. Secondo Syla la serata era stata tranquilla fino all'inizio dei festeggiamenti, poi i pazienti sono aumentati. I dati riguardano solo questo ospedale e non sono un bilancio finale per tutto il Kosovo. Il periodo in cui i fuochi sono permessi finisce il 2 gennaio.",
-      "titoloSq": "Prishtinë, dhjetë të lënduar në spital natën e Vitit të Ri",
-      "testoSq": "Dhjetë persona shkuan pas mesnate në urgjencën e Qendrës Klinike Universitare në Prishtinë. Nëntë prej tyre ishin lënduar nga fishekzjarrët dhe një nga një plumb qorr. Këtë e tha drejtori i Klinikës Emergjente, Naser Syla. Mes të lënduarve nga fishekzjarrët, njëri ka lëndime më të rënda; tetë të tjerët patën lëndime të lehta, morën ndihmë dhe u kthyen në shtëpi. Edhe personi i goditur nga plumbi është jashtë rrezikut. Sipas Sylës, mbrëmja kishte qenë e qetë deri në nisjen e festimeve, pastaj numri i pacientëve u rrit. Të dhënat i përkasin vetëm këtij spitali dhe nuk janë bilanc përfundimtar për gjithë Kosovën. Periudha kur lejohen fishekzjarrët mbaron më 2 janar.",
-      "fonte": "Zoom.al",
-      "link": "https://zoom.al/viti-i-ri-kosove-2027-fishekzjarre-te-lenduar/",
-      "foto": "ospedale"
-    },
-    {
-      "categoria": "Kosovo",
-      "data": "2026-12-31",
-      "titolo": "Kosovo, il 2026 del Parlamento tra crisi e nuova presidente",
-      "testo": "Per il Parlamento del Kosovo il 2026 è stato un anno di crisi politica, chiuso con l'elezione di una nuova presidente della Repubblica. Lo ricostruisce un bilancio pubblicato da Epoka e Re. I partiti non trovarono un accordo sul capo dello Stato e l'assemblea fu sciolta il 28 aprile. Le elezioni anticipate si tennero il 7 giugno. A settembre Albulena Haxhiu è stata confermata alla guida dell'aula ed è nato il governo di Albin Kurti. Justina Shiroka Pula è stata eletta presidente nella seduta cominciata il 6 ottobre, con 81 voti secondo il giornale. La decima legislatura, secondo lo stesso bilancio, ha esaminato 46 disegni di legge e ne ha approvati 35, tra cui 24 ratifiche di accordi internazionali.",
-      "titoloSq": "Kosovë, viti 2026 i Kuvendit mes krizës dhe presidentes së re",
-      "testoSq": "Për Kuvendin e Kosovës viti 2026 ishte një vit krize politike, i mbyllur me zgjedhjen e një presidenteje të re. Këtë e përshkruan një bilanc i botuar nga Epoka e Re. Partitë nuk gjetën marrëveshje për kreun e shtetit dhe Kuvendi u shpërnda më 28 prill. Zgjedhjet e parakohshme u mbajtën më 7 qershor. Në shtator Albulena Haxhiu u konfirmua në krye të Kuvendit dhe u formua qeveria e Albin Kurtit. Justina Shiroka Pula u zgjodh presidente në seancën e nisur më 6 tetor, me 81 vota sipas gazetës. Legjislatura e dhjetë, sipas të njëjtit bilanc, shqyrtoi 46 projektligje dhe miratoi 35, mes tyre 24 ratifikime të marrëveshjeve ndërkombëtare.",
-      "fonte": "Epoka e Re",
-      "link": "https://www.epokaere.com/kuvendi-i-kosoves-ne-vitin-2026-krize-politike-zgjedhje-te-parakohshme-perplasje-parlamentare-dhe-zgjedhja-e-presidentes/",
-      "foto": "pristina"
-    },
-    {
-      "categoria": "Mondo",
-      "data": "2027-01-01",
-      "titolo": "Kashmir indiano, valanga su un villaggio: almeno 65 morti",
-      "testo": "Almeno 65 persone sono morte nel Kashmir amministrato dall'India, dove una valanga ha sepolto il villaggio di GG Sheikh, nella valle di Gurez. Secondo il ministro federale Jitendra Singh, la valanga è caduta probabilmente due o tre giorni prima che arrivasse la notizia, e molte persone risultano ancora disperse. Il villaggio era isolato da giorni, dopo le nevicate più forti degli ultimi decenni. L'allarme è partito quando alcuni abitanti hanno raggiunto una zona con copertura telefonica. Ai soccorsi lavorano l'esercito e le squadre per le emergenze. I voli sono stati sospesi per un periodo, perché gli atterraggi potevano provocare altre valanghe. L'area si trova a circa 2.400 metri di altitudine, a 200 chilometri da Srinagar.",
-      "titoloSq": "Kashmiri indian, orteku mbulon një fshat: të paktën 65 të vdekur",
-      "testoSq": "Të paktën 65 persona humbën jetën në Kashmirin e administruar nga India, ku një ortek mbuloi fshatin GG Sheikh, në luginën e Gurezit. Sipas ministrit federal Jitendra Singh, orteku ra me gjasë dy ose tri ditë para se të merrej vesh lajmi, dhe shumë persona janë ende të zhdukur. Fshati ishte i izoluar prej disa ditësh, pas reshjeve më të mëdha të borës në dekada. Alarmi u dha kur disa banorë arritën në një zonë me mbulim telefonik. Në operacion punojnë ushtria dhe ekipet e emergjencave. Fluturimet u pezulluan për një kohë, sepse uljet mund të shkaktonin ortekë të tjerë. Zona ndodhet rreth 2.400 metra mbi nivelin e detit, 200 kilometra nga Srinagari.",
-      "fonte": "ABC News Australia",
-      "linguaFonte": "en",
-      "link": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
-      "foto": "neve"
-    },
-    {
-      "categoria": "Mondo",
-      "data": "2027-01-01",
-      "titolo": "Russia e Ucraina, tregua di Capodanno tra accuse reciproche",
-      "testo": "La tregua di Capodanno tra Russia e Ucraina, mediata dagli Stati Uniti, ha in gran parte retto durante la notte, ma le due parti si accusano di averla violata. Lo Stato maggiore ucraino parla di sei civili uccisi e 15 feriti dall'inizio del cessate il fuoco. Secondo il sindaco di Kharkiv, Igor Terekhov, droni russi hanno colpito due volte la città e ucciso un bambino. Giovedì i due Paesi si sono scambiati 350 prigionieri ciascuno, dopo un numero uguale il giorno prima: in tutto 1.400 in una settimana. Il comandante dell'esercito ucraino, Mykhailo Drapaty, ha detto che il Paese entra nel 2027 senza illusioni. Secondo un'analisi dell'AFP, nel 2026 le forze russe hanno guadagnato meno di 70 chilometri quadrati, l'avanzata annuale più piccola dall'invasione del 2022.",
-      "titoloSq": "Rusi dhe Ukrainë, armëpushimi i Vitit të Ri mes akuzave të ndërsjella",
-      "testoSq": "Armëpushimi i Vitit të Ri mes Rusisë dhe Ukrainës, i ndërmjetësuar nga Shtetet e Bashkuara, u respektua kryesisht gjatë natës, por palët akuzojnë njëra-tjetrën për shkelje. Shtabi i Përgjithshëm ukrainas flet për gjashtë civilë të vrarë dhe 15 të plagosur që nga fillimi i armëpushimit. Sipas kryetarit të Kharkivit, Igor Terekhov, dronët rusë goditën dy herë qytetin dhe vranë një fëmijë. Të enjten dy vendet shkëmbyen nga 350 robër lufte secili, pas një numri të njëjtë një ditë më parë: gjithsej 1.400 brenda një jave. Komandanti i ushtrisë ukrainase, Mykhailo Drapaty, tha se vendi hyn në vitin 2027 pa iluzione. Sipas një analize të AFP-së, në vitin 2026 forcat ruse fituan më pak se 70 kilometra katrorë, përparimi vjetor më i vogël që nga pushtimi i vitit 2022.",
-      "fonte": "France 24",
-      "linguaFonte": "en",
-      "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-      "foto": "kiev"
-    },
-    {
-      "categoria": "Economia",
-      "data": "2027-01-01",
-      "titolo": "Auto canadesi, Trump porta i dazi americani al 35%",
-      "testo": "Il presidente americano Donald Trump ha firmato il 31 dicembre un atto che alza dal 25 al 35% i dazi sulle auto canadesi e sui principali componenti. Per i prodotti che rispettano l'accordo commerciale nordamericano, la tassa si applicherà solo alla parte di valore non statunitense. L'aumento entrerà in vigore entro una settimana dalla pubblicazione dell'avviso ufficiale. Trump aveva minacciato di arrivare al 50%. Il primo ministro canadese Mark Carney ha definito la misura ingiustificata e contraria all'accordo, e ha detto che il Canada è pronto a reagire. Il premier dell'Ontario, Doug Ford, chiede un dazio uguale sui veicoli americani. Secondo Carney, il settore dà lavoro a circa 125 mila persone in Canada e a un milione negli Stati Uniti.",
-      "titoloSq": "Makinat kanadeze, Trump i çon tarifat amerikane në 35%",
-      "testoSq": "Presidenti amerikan Donald Trump nënshkroi më 31 dhjetor një akt që i rrit nga 25 në 35% tarifat për makinat kanadeze dhe pjesët kryesore të tyre. Për produktet që respektojnë marrëveshjen tregtare të Amerikës së Veriut, tarifa do të zbatohet vetëm për pjesën e vlerës që nuk është amerikane. Rritja hyn në fuqi brenda një jave nga botimi i njoftimit zyrtar. Trump kishte kërcënuar me 50%. Kryeministri kanadez Mark Carney e quajti masën të pajustifikuar dhe në kundërshtim me marrëveshjen, dhe tha se Kanadaja është gati të reagojë. Kryeministri i Ontarios, Doug Ford, kërkon një tarifë të barabartë për automjetet amerikane. Sipas Carney-t, sektori punëson rreth 125 mijë veta në Kanada dhe një milion në Shtetet e Bashkuara.",
-      "fonte": "Yahoo News Canada",
-      "linguaFonte": "en",
-      "link": "https://ca.news.yahoo.com/mark-carney-us-democrats-slam-trumps-new-years-eve-auto-tariff-hike-on-canada-amid-warnings-it-could-put-good-paying-jobs-at-risk-004037306.html",
-      "foto": "traffico"
-    },
-    {
-      "categoria": "Economia",
-      "data": "2026-12-31",
-      "titolo": "Albania, nel 2026 l'euro al minimo storico sul lek",
-      "testo": "Nel 2026 il cambio medio tra euro e lek albanese è sceso al livello più basso mai registrato. Secondo i dati della Banca d'Albania un euro è valso in media 93,71 lek, il 4,2% in meno rispetto al 2025. È il sesto calo annuale di fila. Confrontando i valori di fine dicembre, la discesa in un anno è di circa il 7,6%. La banca centrale lega il calo al miglioramento della bilancia dei pagamenti, alla maggiore produttività del lavoro e alla tendenza degli albanesi a risparmiare e prendere prestiti in lek. Nei primi nove mesi il saldo delle partite correnti è stato positivo per 393 milioni di euro. La discesa riguarda anche altre valute: in media il dollaro ha perso il 5,8% e la sterlina il 4,2%.",
-      "titoloSq": "Shqipëri, në 2026-n euro në minimumin historik ndaj lekut",
-      "testoSq": "Në vitin 2026 kursi mesatar i euros ndaj lekut zbriti në nivelin më të ulët të regjistruar ndonjëherë. Sipas të dhënave të Bankës së Shqipërisë, një euro vlejti mesatarisht 93,71 lekë, 4,2% më pak se në vitin 2025. Është rënia e gjashtë vjetore radhazi. Duke krahasuar vlerat e fundit të dhjetorit, ulja brenda një viti është rreth 7,6%. Banka qendrore e lidh rënien me përmirësimin e bilancit të pagesave, me rritjen e produktivitetit të punës dhe me prirjen e shqiptarëve për të kursyer e për të marrë hua në lekë. Në nëntëmujorin e parë llogaria korrente ishte pozitive me 393 milionë euro. Rënia prek edhe monedha të tjera: mesatarisht dollari humbi 5,8% dhe paundi 4,2%.",
-      "fonte": "Albeu",
-      "link": "https://albeu.com/lajme/euro-prek-minimum-te-ri-historik-ne-2026-leku-forcohet-serish/1160703/",
-      "foto": "euro"
-    },
-    {
-      "categoria": "Tecnologia",
-      "data": "2026-12-22",
-      "titolo": "Starship, SpaceX recupera per la prima volta il razzo intero",
-      "testo": "SpaceX ha recuperato per la prima volta entrambe le parti del razzo Starship nella stessa missione. Il lancio, il sedicesimo del programma, è avvenuto il 21 dicembre dalla base di Starbase, in Texas. Dopo circa sei minuti e mezzo il primo stadio è tornato indietro ed è stato afferrato dai bracci della torre. La parte superiore ha raggiunto l'orbita, ha rilasciato 24 satelliti Starlink ed è stata ripresa allo stesso modo il giorno dopo. Durante il rientro del primo stadio uno dei tre motori centrali non si è acceso, ma gli altri hanno compensato. Il prossimo passo è il trasferimento di carburante in orbita tra due Starship, da cui possono dipendere le missioni lunari Artemis della NASA.",
-      "titoloSq": "Starship, SpaceX rikuperon për herë të parë raketën e plotë",
-      "testoSq": "SpaceX ka rikuperuar për herë të parë të dyja pjesët e raketës Starship në të njëjtin mision. Lëshimi, i gjashtëmbëdhjeti i programit, u bë më 21 dhjetor nga baza Starbase në Teksas. Pas rreth gjashtë minutash e gjysmë pjesa e parë u kthye dhe u kap nga krahët e kullës. Pjesa e sipërme arriti në orbitë, lëshoi 24 satelitë Starlink dhe u kap në të njëjtën mënyrë një ditë më pas. Gjatë kthimit të pjesës së parë, një nga tre motorët qendrorë nuk u ndez, por të tjerët e kompensuan. Hapi tjetër është kalimi i karburantit në orbitë mes dy Starship-eve, nga i cili mund të varen misionet hënore Artemis të NASA-s.",
-      "fonte": "Scientific American",
-      "linguaFonte": "en",
-      "link": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
-      "foto": "razzo"
-    },
-    {
-      "categoria": "Tecnologia",
-      "data": "2026-12-30",
-      "titolo": "Stati Uniti, appello a cambiare in fretta i sistemi di cifratura",
-      "testo": "Cinque enti americani, tra cui NSA, CISA e NIST, chiedono di accelerare il passaggio a sistemi di cifratura capaci di resistere ai computer quantistici. La dichiarazione comune è del 30 dicembre e segue un primo avviso del 2 dicembre. Al primo posto ci sono tre gruppi di algoritmi considerati più vulnerabili, tra cui DSA, per i quali le contromisure vanno prese subito. Anche molte chiavi a curva ellittica di uso comune, come P-256 ed Ed25519, devono essere sostituite in tempi rapidi. Si comincia dai sistemi di maggior valore e dai dati che devono restare segreti a lungo. Dove l'aggiornamento immediato non è possibile, gli enti consigliano protezioni aggiuntive.",
-      "titoloSq": "SHBA, thirrje për ndryshim të shpejtë të sistemeve të kodimit",
-      "testoSq": "Pesë institucione amerikane, mes tyre NSA, CISA dhe NIST, kërkojnë të përshpejtohet kalimi në sisteme kodimi që u rezistojnë kompjuterëve kuantikë. Deklarata e përbashkët mban datën 30 dhjetor dhe vjen pas një paralajmërimi të parë më 2 dhjetor. Në krye janë tri grupe algoritmesh që konsiderohen më të cenueshme, mes tyre DSA, për të cilat masat duhen marrë menjëherë. Edhe shumë çelësa me kurba eliptike në përdorim të gjerë, si P-256 dhe Ed25519, duhet të zëvendësohen shpejt. Fillohet nga sistemet me vlerë më të lartë dhe nga të dhënat që duhet të mbeten sekrete për një kohë të gjatë. Aty ku përditësimi i menjëhershëm nuk është i mundur, institucionet këshillojnë mbrojtje shtesë.",
-      "fonte": "CISA",
-      "linguaFonte": "en",
-      "link": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
-      "foto": "computer"
-    },
-    {
-      "categoria": "Scienza",
-      "data": "2026-12-30",
-      "titolo": "Titano, trovata una molecola legata alla chimica della vita",
-      "testo": "Nell'atmosfera di Titano, la grande luna di Saturno, è stata individuata per la prima volta con certezza la metanimmina. È una molecola che può partecipare alla formazione di composti come la glicina, un amminoacido, e l'adenina. La scoperta è di un gruppo guidato da Alexander Thelen, del Caltech, che ha usato le osservazioni del radiotelescopio ALMA, in Cile. La sonda Cassini aveva fornito solo indizi indiretti. Lo studio è uscito il 14 dicembre su The Astrophysical Journal Letters. Il risultato non dimostra che su Titano ci sia vita, e né glicina né adenina sono state rilevate. Negli anni Trenta è previsto l'arrivo sulla luna della missione Dragonfly della NASA.",
-      "titoloSq": "Titan, gjendet një molekulë e lidhur me kiminë e jetës",
-      "testoSq": "Në atmosferën e Titanit, hënës së madhe të Saturnit, është identifikuar për herë të parë me siguri metanimina. Është një molekulë që mund të marrë pjesë në formimin e përbërjeve si glicina, një aminoacid, dhe adenina. Zbulimi është i një grupi të drejtuar nga Alexander Thelen i Caltech-ut, i cili përdori vëzhgimet e radioteleskopit ALMA në Kili. Sonda Cassini kishte dhënë vetëm shenja të tërthorta. Studimi u botua më 14 dhjetor në The Astrophysical Journal Letters. Rezultati nuk vërteton se në Titan ka jetë, dhe as glicina, as adenina nuk janë zbuluar. Në vitet '30 pritet të mbërrijë në këtë hënë misioni Dragonfly i NASA-s.",
-      "fonte": "EarthSky",
-      "linguaFonte": "en",
-      "link": "https://earthsky.org/space/organic-molecule-found-on-titan-methanimine-prebiotic-molecule/",
-      "foto": "radiotelescopio"
-    },
-    {
-      "categoria": "Sport",
-      "data": "2026-12-31",
-      "titolo": "Calcio albanese, il 2026 tra il Mondiale mancato e l'Egnatia",
-      "testo": "Il 2026 del calcio albanese si chiude con un Mondiale sfumato e un buon cammino europeo dell'Egnatia, nel bilancio di Top Channel. La nazionale ha perso 2-1 lo spareggio contro la Polonia a Varsavia, dopo essere passata in vantaggio con Arbër Hoxha. Il commissario tecnico Sylvinho ha lasciato dopo più di tre anni, e il 19 maggio è stato presentato l'italiano Rolando Maran, che ha poi vinto il girone di Nations League. L'Egnatia ha conquistato il terzo campionato di fila battendo 2-0 la Dinamo City. In Conference League ha raccolto otto punti in sei partite, arrivando ventunesima e qualificandosi per gli spareggi. Bylis e Flamurtari sono retrocesse, Laçi e Skënderbeu sono state promosse.",
-      "titoloSq": "Futbolli shqiptar, viti 2026 mes Botërorit të humbur dhe Egnatias",
-      "testoSq": "Viti 2026 i futbollit shqiptar mbyllet me Botërorin e humbur dhe me një rrugëtim të mirë evropian të Egnatias, sipas bilancit të Top Channel. Kombëtarja humbi 2-1 ndeshjen vendimtare kundër Polonisë në Varshavë, pasi kishte kaluar në avantazh me Arbër Hoxhën. Trajneri Sylvinho u largua pas më shumë se tre vjetësh, dhe më 19 maj u prezantua italiani Rolando Maran, i cili më pas fitoi grupin në Ligën e Kombeve. Egnatia fitoi titullin e tretë radhazi duke mundur 2-0 Dinamo Cityn. Në Conference League mblodhi tetë pikë në gjashtë ndeshje, doli e 21-ta dhe u kualifikua për fazën tjetër. Bylisi dhe Flamurtari ranë nga kategoria, ndërsa Laçi dhe Skënderbeu u ngjitën.",
-      "fonte": "Top Channel",
-      "link": "https://top-channel.tv/2026/12/31/viti-2026-per-futbollin-shqiptar-nga-endrra-e-boterorit-te-ndryshimi-i-trajnerit-te-kombetares-dhe-historia-e-egnatias-ne-europe/",
-      "foto": "stadio-tirana"
-    },
-    {
-      "categoria": "Cultura",
-      "data": "2026-12-29",
-      "titolo": "«Dua» di Blerta Basholli nei cinema francesi da febbraio",
-      "testo": "Il film «Dua» della regista kosovara Blerta Basholli uscirà nelle sale francesi il 10 febbraio 2027. Lo riporta Dukagjini, citando un portale francese di cinema che lo ha inserito tra i titoli presentati il 29 dicembre. La storia si svolge a Pristina alla fine degli anni Novanta, mentre la repressione serba si aggrava e si avvicina la guerra. La protagonista è una ragazza di 13 anni, Dua, che diventa bersaglio di violenze e trova un'amica coraggiosa. Il film, coprodotto da Kosovo, Svizzera e Francia, si ispira in parte alle esperienze della regista. È stato presentato in prima mondiale a Cannes nel 2026, nella Settimana della critica, dove ha vinto il premio SACD. Basholli aveva già diretto «Zgjoi», grande successo al festival Sundance.",
-      "titoloSq": "«Dua» e Blerta Bashollit në kinematë franceze nga shkurti",
-      "testoSq": "Filmi «Dua» i regjisores kosovare Blerta Basholli del në kinematë franceze më 10 shkurt 2027. Këtë e raporton Dukagjini, duke cituar një portal francez të kinemasë që e përfshiu mes titujve të prezantuar më 29 dhjetor. Ngjarja zhvillohet në Prishtinë në fund të viteve nëntëdhjetë, ndërsa represioni serb shtohej dhe lufta po afrohej. Personazhi kryesor është një vajzë 13-vjeçare, Dua, e cila bëhet shënjestër e dhunës dhe gjen një shoqe të guximshme. Filmi, bashkëprodhim i Kosovës, Zvicrës dhe Francës, frymëzohet pjesërisht nga përvojat e regjisores. Premierën botërore e pati në Kanë në vitin 2026, në Javën e Kritikës, ku fitoi çmimin SACD. Basholli kishte drejtuar më parë «Zgjoin», që pati sukses të madh në festivalin Sundance.",
-      "fonte": "Dukagjini",
-      "link": "https://www.dukagjini.com/sq/2026/12/filmi-dua-terheq-vemendjen-mediave-franceze-rikthen-kujtesen-represionit-serb-kosove/",
-      "foto": "cinema"
-    }
-  ],
-  "togli": [
-    "https://www.aa.com.tr/sq/bota/hyn-n%C3%AB-fuqi-arm%C3%ABpushimi-i-vitit-t%C3%AB-ri-mes-rusis%C3%AB-dhe-ukrain%C3%ABs/4176322",
-    "https://kosovapost.net/dita-e-214-te-e-protestes-ne-tirane-qytetaret-mblidhen-serish-para-kryeministrise/",
-    "https://www.botasot.info/shqiperia/2563850/policia-per-31-dhjetorin-plan-i-posacem-per-tubimin-dhe-festen-ne-sheshin-quot-skenderbej-quot/"
-  ],
-  "primo_piano": [
-    "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/",
-    "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
-    "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-    "https://zoom.al/viti-i-ri-kosove-2027-fishekzjarre-te-lenduar/",
-    "https://shqiptarja.com/lajm/bilanci-i-2026es-rama-ne-konference-me-gazetaret",
-    "https://albeu.com/lajme/euro-prek-minimum-te-ri-historik-ne-2026-leku-forcohet-serish/1160703/",
-    "https://skyweb.al/2026/12/25/nga-100-leke-ne-100-83-apo-ne-110-tvsh-ja-21-mund-te-sjelle-rritje-ekstra-cmimesh-rreziku-i-rrumbullakosjes/",
-    "https://www.epokaere.com/kuvendi-i-kosoves-ne-vitin-2026-krize-politike-zgjedhje-te-parakohshme-perplasje-parlamentare-dhe-zgjedhja-e-presidentes/",
-    "https://ca.news.yahoo.com/mark-carney-us-democrats-slam-trumps-new-years-eve-auto-tariff-hike-on-canada-amid-warnings-it-could-put-good-paying-jobs-at-risk-004037306.html",
-    "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
-    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639",
-    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-    "https://earthsky.org/space/organic-molecule-found-on-titan-methanimine-prebiotic-molecule/",
-    "https://www.dukagjini.com/sq/2026/12/filmi-dua-terheq-vemendjen-mediave-franceze-rikthen-kujtesen-represionit-serb-kosove/"
-  ]
+ "notizie": [
+  {
+   "categoria": "Albania",
+   "data": "2027-01-01",
+   "titolo": "Albania, IVA al 6% su 54 gruppi di alimenti e prodotti di base",
+   "testo": "Dal 1° gennaio 2027 in Albania l'IVA scende dal 20 al 6% su 54 voci di prodotti di base. L'elenco, fissato da una decisione del governo del 30 dicembre, comprende pane, farina, riso, pasta, latte, yogurt naturale, formaggio bianco, uova, olio, carne, pesce, frutta e verdura. Rientrano anche l'acqua in bottiglia e alcuni prodotti per l'igiene delle donne e dei bambini. Nello stesso pacchetto fiscale l'aliquota ordinaria sale al 21% e quella sugli alloggi turistici passa dal 6 al 10%. La soglia di fatturato per registrarsi all'IVA si dimezza, da 10 a 5 milioni di lek l'anno. L'amministrazione fiscale invita le imprese a controllare i codici dei prodotti e ad aggiornare le casse.",
+   "titoloSq": "Shqipëri, TVSH 6% për 54 grupe ushqimesh dhe produktesh bazë",
+   "testoSq": "Nga 1 janari 2027, TVSH-ja në Shqipëri ulet nga 20 në 6% për 54 zëra produktesh bazë. Lista, e përcaktuar me një vendim të qeverisë të 30 dhjetorit, përfshin bukën, miellin, orizin, makaronat, qumështin, kosin natyral, djathin e bardhë, vezët, vajin, mishin, peshkun, frutat dhe perimet. Aty hyjnë edhe uji i ambalazhuar dhe disa produkte higjienike për gratë dhe fëmijët. Në të njëjtën paketë fiskale, shkalla standarde rritet në 21%, ndërsa ajo për akomodimin turistik kalon nga 6 në 10%. Kufiri i qarkullimit për regjistrimin në TVSH përgjysmohet, nga 10 në 5 milionë lekë në vit. Administrata tatimore u kërkon bizneseve të kontrollojnë kodet e produkteve dhe të përditësojnë sistemet e faturimit.",
+   "titoloEn": "Albania cuts VAT to 6% on 54 groups of food and basic goods",
+   "testoEn": "From 1 January 2027, VAT in Albania falls from 20% to 6% on 54 categories of basic goods. The list, set by a government decision of 30 December, covers bread, flour, rice, pasta, milk, natural yogurt, white cheese, eggs, oil, meat, fish, fruit and vegetables. Bottled water and some hygiene products for women and children are also included. Under the same tax package the standard rate rises to 21%, while the rate for tourist accommodation goes from 6% to 10%. The turnover threshold for VAT registration is halved, from 10 to 5 million lek a year. The tax administration is asking businesses to check product codes and update their invoicing systems.",
+   "fonte": "RTSH",
+   "link": "https://rtsh.al/paketa-fiskale-2027-nga-1-janari-ndryshojne-tvsh-ja-pragu-i-bizneseve-dhe-taksat/",
+   "foto": "mercato"
+  },
+  {
+   "categoria": "Mondo",
+   "data": "2026-12-31",
+   "titolo": "ONU, Guterres lascia senza un successore: guida provvisoria a Pollard",
+   "testo": "António Guterres lascia la guida delle Nazioni Unite dopo dieci anni, senza che sia stato scelto un successore. Dal 1° gennaio 2027 il posto di segretario generale va in via provvisoria a Catherine Pollard, diplomatica di lunga esperienza all'ONU, per un periodo iniziale di due mesi. Dopo mesi di trattative, i membri del Consiglio di sicurezza non hanno trovato un accordo su un nome. Guterres, 77 anni, era in carica dal 2017 ed era stato confermato nel 2021. Nel messaggio di addio ha scritto di andarsene senza illusioni sullo stato del mondo. L'organizzazione attraversa anche una grave crisi finanziaria, legata soprattutto ai tagli dei contributi americani e alle quote non versate da altri Paesi.",
+   "titoloSq": "OKB, Guterres largohet pa pasues: drejtimi i përkohshëm te Pollard",
+   "testoSq": "António Guterres e lë drejtimin e Kombeve të Bashkuara pas dhjetë vjetësh, pa u zgjedhur ende një pasues. Nga 1 janari 2027, detyrën e sekretarit të përgjithshëm e merr përkohësisht Catherine Pollard, diplomate me përvojë të gjatë në OKB, fillimisht për dy muaj. Pas muajsh negociatash, anëtarët e Këshillit të Sigurimit nuk arritën të bien dakord për një emër. Guterres, 77 vjeç, ishte në detyrë që nga viti 2017 dhe u rizgjodh në vitin 2021. Në mesazhin e lamtumirës ai shkroi se largohet pa iluzione për gjendjen e botës. Organizata po kalon edhe një krizë të rëndë financiare, e lidhur sidomos me shkurtimin e kontributeve amerikane dhe me kuotat e papaguara nga vende të tjera.",
+   "titoloEn": "UN: Guterres leaves with no successor, Pollard takes over as interim",
+   "testoEn": "António Guterres is stepping down as head of the United Nations after ten years, with no successor chosen. From 1 January 2027 the post of Secretary-General goes on an interim basis to Catherine Pollard, a long-serving UN diplomat, initially for two months. After months of negotiations, the members of the Security Council could not agree on a name. Guterres, 77, had been in office since 2017 and was reappointed in 2021. In his farewell message he wrote that he was leaving without illusions about the state of the world. The organisation is also going through a serious financial crisis, linked above all to cuts in US contributions and to dues left unpaid by other countries.",
+   "fonte": "Bluewin",
+   "link": "https://www.bluewin.ch/en/news/international/un-secretary-general-guterres-bids-farewell-without-any-illusions-about-the-state-of-our-world-li.3735991",
+   "foto": "onu",
+   "linguaFonte": "en"
+  }
+ ],
+ "togli": [],
+ "traduzioni": {
+  "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/": {
+   "titoloEn": "Tirana, tension at New Year's Eve protest",
+   "testoEn": "The anti-government protest on New Year's Eve in Tirana saw moments of tension in front of the prime minister's office. Demonstrators had gathered in Skanderbeg Square, where other citizens were celebrating the arrival of 2027, and police had formed a cordon to keep the two groups apart. After midnight the march moved towards the prime minister's office. Some participants threw fireworks and police responded with a vehicle spraying water. The director of Tirana police, Oliger Torba, said seven people had been taken to the police station. According to Albanian media, six people were injured by pyrotechnic devices. Police stepped in to disperse the crowd and clear the boulevard in front of the building."
+  }
+ }
 }
