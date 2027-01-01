@@ -2,37 +2,190 @@
  "notizie": [
   {
    "categoria": "Albania",
-   "data": "2027-01-01",
-   "titolo": "Albania, IVA al 6% su 54 gruppi di alimenti e prodotti di base",
-   "testo": "Dal 1° gennaio 2027 in Albania l'IVA scende dal 20 al 6% su 54 voci di prodotti di base. L'elenco, fissato da una decisione del governo del 30 dicembre, comprende pane, farina, riso, pasta, latte, yogurt naturale, formaggio bianco, uova, olio, carne, pesce, frutta e verdura. Rientrano anche l'acqua in bottiglia e alcuni prodotti per l'igiene delle donne e dei bambini. Nello stesso pacchetto fiscale l'aliquota ordinaria sale al 21% e quella sugli alloggi turistici passa dal 6 al 10%. La soglia di fatturato per registrarsi all'IVA si dimezza, da 10 a 5 milioni di lek l'anno. L'amministrazione fiscale invita le imprese a controllare i codici dei prodotti e ad aggiornare le casse.",
-   "titoloSq": "Shqipëri, TVSH 6% për 54 grupe ushqimesh dhe produktesh bazë",
-   "testoSq": "Nga 1 janari 2027, TVSH-ja në Shqipëri ulet nga 20 në 6% për 54 zëra produktesh bazë. Lista, e përcaktuar me një vendim të qeverisë të 30 dhjetorit, përfshin bukën, miellin, orizin, makaronat, qumështin, kosin natyral, djathin e bardhë, vezët, vajin, mishin, peshkun, frutat dhe perimet. Aty hyjnë edhe uji i ambalazhuar dhe disa produkte higjienike për gratë dhe fëmijët. Në të njëjtën paketë fiskale, shkalla standarde rritet në 21%, ndërsa ajo për akomodimin turistik kalon nga 6 në 10%. Kufiri i qarkullimit për regjistrimin në TVSH përgjysmohet, nga 10 në 5 milionë lekë në vit. Administrata tatimore u kërkon bizneseve të kontrollojnë kodet e produkteve dhe të përditësojnë sistemet e faturimit.",
-   "titoloEn": "Albania cuts VAT to 6% on 54 groups of food and basic goods",
-   "testoEn": "From 1 January 2027, VAT in Albania falls from 20% to 6% on 54 categories of basic goods. The list, set by a government decision of 30 December, covers bread, flour, rice, pasta, milk, natural yogurt, white cheese, eggs, oil, meat, fish, fruit and vegetables. Bottled water and some hygiene products for women and children are also included. Under the same tax package the standard rate rises to 21%, while the rate for tourist accommodation goes from 6% to 10%. The turnover threshold for VAT registration is halved, from 10 to 5 million lek a year. The tax administration is asking businesses to check product codes and update their invoicing systems.",
-   "fonte": "RTSH",
-   "link": "https://rtsh.al/paketa-fiskale-2027-nga-1-janari-ndryshojne-tvsh-ja-pragu-i-bizneseve-dhe-taksat/",
-   "foto": "mercato"
+   "data": "2026-12-31",
+   "titolo": "Albania, via libera alla sostituzione temporanea dei sindaci in arresto",
+   "testo": "Il presidente albanese Bajram Begaj ha firmato la legge che permette di sostituire in via temporanea i sindaci in carcere o agli arresti domiciliari. Il Parlamento l'aveva approvata con 84 voti. Il primo caso atteso è Tirana, dove Erion Veliaj è in custodia cautelare dal febbraio 2025. Sarà il sindaco a proporre tre nomi, che il consiglio comunale voterà nell'ordine indicato; se nessuno passa, il consiglio può scegliere un'altra persona. Il sindaco sostituito conserva mandato e stipendio. La legge entra in vigore 15 giorni dopo la pubblicazione ufficiale. Per i socialisti colma un vuoto, per l'opposizione serve a prendere il controllo politico della capitale. Veliaj è sotto processo e respinge le accuse; la prossima udienza è il 12 gennaio.",
+   "titoloSq": "Shqipëri, hapet rruga për zëvendësimin e kryebashkiakëve në arrest",
+   "testoSq": "Presidenti Bajram Begaj ka dekretuar ligjin që lejon zëvendësimin e përkohshëm të kryetarëve të bashkive që ndodhen në burg ose në arrest shtëpie. Kuvendi e kishte miratuar me 84 vota. Rasti i parë pritet të jetë Tirana, ku Erion Veliaj është në paraburgim që nga shkurti 2025. Kryebashkiaku propozon tre emra, të cilët këshilli bashkiak i voton sipas renditjes; nëse asnjëri nuk kalon, këshilli mund të zgjedhë një person tjetër. Kryebashkiaku i zëvendësuar i ruan mandatin dhe pagën. Ligji hyn në fuqi 15 ditë pas botimit në Fletoren Zyrtare. Sipas socialistëve, ai plotëson një boshllëk ligjor, ndërsa sipas opozitës synon kontrollin politik të kryeqytetit. Veliaj është në gjyq dhe i kundërshton akuzat; seanca e radhës është më 12 janar.",
+   "titoloEn": "Albania clears the way to temporarily replace mayors under arrest",
+   "testoEn": "Albanian President Bajram Begaj has signed a law allowing mayors who are in prison or under house arrest to be replaced temporarily. Parliament had passed it with 84 votes. The first case is expected to be Tirana, where Erion Veliaj has been in pre-trial detention since February 2025. The mayor proposes three names, which the municipal council votes on in the order given; if none passes, the council can choose someone else. A replaced mayor keeps both mandate and salary. The law takes effect 15 days after official publication. The Socialists say it fills a legal gap, while the opposition says it is meant to gain political control of the capital. Veliaj is on trial and denies the charges; the next hearing is on 12 January.",
+   "fonte": "Bota Sot",
+   "link": "https://www.botasot.info/shqiperia/2564077/begaj-dekreton-ligjin-qe-i-hap-rruge-drejtuesit-te-perkohshem-te-bashkise-se-tiranes/",
+   "foto": "parlamento-albania"
+  },
+  {
+   "categoria": "Kosovo",
+   "data": "2026-12-31",
+   "titolo": "Kosovo, medaglie ai primi soldati rientrati dalla missione per Gaza",
+   "testo": "I militari del primo contingente della Forza di sicurezza del Kosovo impegnato nella missione per Gaza hanno ricevuto la medaglia per la partecipazione a operazioni internazionali. L'ha consegnata il ministro della Difesa Ejup Maqedonci. I primi ufficiali erano partiti il 28 maggio 2026 e gli altri li avevano raggiunti il 10 luglio. Sono tornati in Kosovo dopo il passaggio di consegne al secondo contingente. Nella Forza internazionale di stabilizzazione si sono occupati di collegamento militare, logistica, affari civili, informazione e coordinamento medico. Secondo il ministro è la prima volta che soldati kosovari partecipano a una missione approvata dal Consiglio di sicurezza dell'ONU, di cui il Kosovo non è membro.",
+   "titoloSq": "Kosovë, medalje për ushtarët e parë të kthyer nga misioni për Gazën",
+   "testoSq": "Ushtarakët e kontingjentit të parë të Forcës së Sigurisë së Kosovës në misionin për Gazën kanë marrë medaljen për pjesëmarrje në operacione ndërkombëtare. Atë e ndau ministri i Mbrojtjes, Ejup Maqedonci. Oficerët e parë ishin nisur më 28 maj 2026, ndërsa të tjerët iu bashkuan më 10 korrik. Ata u kthyen në Kosovë pasi ia dorëzuan detyrat kontingjentit të dytë. Në Forcën Ndërkombëtare të Stabilizimit u morën me ndërlidhjen ushtarake, logjistikën, çështjet civile, informimin dhe koordinimin mjekësor. Sipas ministrit, është hera e parë që ushtarë të Kosovës marrin pjesë në një mision të miratuar nga Këshilli i Sigurimit i OKB-së, ku Kosova nuk është anëtare.",
+   "titoloEn": "Kosovo honours its first soldiers back from the Gaza mission",
+   "testoEn": "Members of the first Kosovo Security Force contingent in the mission for Gaza have received the medal for participation in international operations. It was presented by Defence Minister Ejup Maqedonci. The first officers had left on 28 May 2026 and the others joined them on 10 July. They returned to Kosovo after handing over to the second contingent. Within the International Stabilization Force they worked on military liaison, logistics, civil affairs, information and medical coordination. According to the minister, it is the first time that Kosovo's soldiers have taken part in a mission approved by the Security Council of the UN, of which Kosovo is not a member.",
+   "fonte": "Dukagjini",
+   "link": "https://www.dukagjini.com/sq/2026/12/maqedonci-dekoron-ushtaret-fsk-sherbyen-misionin-gazen/",
+   "foto": "aereo"
   },
   {
    "categoria": "Mondo",
    "data": "2026-12-31",
-   "titolo": "ONU, Guterres lascia senza un successore: guida provvisoria a Pollard",
-   "testo": "António Guterres lascia la guida delle Nazioni Unite dopo dieci anni, senza che sia stato scelto un successore. Dal 1° gennaio 2027 il posto di segretario generale va in via provvisoria a Catherine Pollard, diplomatica di lunga esperienza all'ONU, per un periodo iniziale di due mesi. Dopo mesi di trattative, i membri del Consiglio di sicurezza non hanno trovato un accordo su un nome. Guterres, 77 anni, era in carica dal 2017 ed era stato confermato nel 2021. Nel messaggio di addio ha scritto di andarsene senza illusioni sullo stato del mondo. L'organizzazione attraversa anche una grave crisi finanziaria, legata soprattutto ai tagli dei contributi americani e alle quote non versate da altri Paesi.",
-   "titoloSq": "OKB, Guterres largohet pa pasues: drejtimi i përkohshëm te Pollard",
-   "testoSq": "António Guterres e lë drejtimin e Kombeve të Bashkuara pas dhjetë vjetësh, pa u zgjedhur ende një pasues. Nga 1 janari 2027, detyrën e sekretarit të përgjithshëm e merr përkohësisht Catherine Pollard, diplomate me përvojë të gjatë në OKB, fillimisht për dy muaj. Pas muajsh negociatash, anëtarët e Këshillit të Sigurimit nuk arritën të bien dakord për një emër. Guterres, 77 vjeç, ishte në detyrë që nga viti 2017 dhe u rizgjodh në vitin 2021. Në mesazhin e lamtumirës ai shkroi se largohet pa iluzione për gjendjen e botës. Organizata po kalon edhe një krizë të rëndë financiare, e lidhur sidomos me shkurtimin e kontributeve amerikane dhe me kuotat e papaguara nga vende të tjera.",
-   "titoloEn": "UN: Guterres leaves with no successor, Pollard takes over as interim",
-   "testoEn": "António Guterres is stepping down as head of the United Nations after ten years, with no successor chosen. From 1 January 2027 the post of Secretary-General goes on an interim basis to Catherine Pollard, a long-serving UN diplomat, initially for two months. After months of negotiations, the members of the Security Council could not agree on a name. Guterres, 77, had been in office since 2017 and was reappointed in 2021. In his farewell message he wrote that he was leaving without illusions about the state of the world. The organisation is also going through a serious financial crisis, linked above all to cuts in US contributions and to dues left unpaid by other countries.",
-   "fonte": "Bluewin",
-   "link": "https://www.bluewin.ch/en/news/international/un-secretary-general-guterres-bids-farewell-without-any-illusions-about-the-state-of-our-world-li.3735991",
+   "titolo": "Libano, dopo 48 anni finisce il mandato dei caschi blu dell'UNIFIL",
+   "testo": "Il mandato dell'UNIFIL, la missione dell'ONU nel sud del Libano, è scaduto il 31 dicembre dopo 48 anni. La forza era nata nel 1978 e conta oggi circa 7.500 militari di 45 Paesi, con quasi 800 civili. Tra i contingenti più numerosi ci sono quelli di Italia, Indonesia e Spagna. I soldati non lasceranno subito le basi: il ritiro comincia il 1° gennaio 2027, in accordo con l'esercito libanese, e dovrebbe finire entro il 31 dicembre. Nel frattempo la missione mantiene compiti limitati. Entro il 31 marzo il Consiglio di sicurezza dovrebbe decidere quale sostegno dare al Libano dopo la partenza. Si discute anche di una possibile missione europea per addestrare le forze libanesi.",
+   "titoloSq": "Liban, pas 48 vjetësh përfundon mandati i paqeruajtësve të UNIFIL-it",
+   "testoSq": "Mandati i UNIFIL-it, misionit të OKB-së në jug të Libanit, përfundoi më 31 dhjetor, pas 48 vjetësh. Forca u krijua në vitin 1978 dhe sot ka rreth 7.500 ushtarë nga 45 vende, si edhe gati 800 civilë. Ndër kontingjentet më të mëdha janë ato të Italisë, Indonezisë dhe Spanjës. Ushtarët nuk do t'i lënë menjëherë bazat: tërheqja nis më 1 janar 2027, në bashkërendim me ushtrinë libaneze, dhe pritet të mbyllet deri më 31 dhjetor. Ndërkohë misioni ruan detyra të kufizuara. Deri më 31 mars, Këshilli i Sigurimit pritet të vendosë se çfarë mbështetjeje do t'i jepet Libanit pas largimit. Po diskutohet edhe një mision i mundshëm evropian për trajnimin e forcave libaneze.",
+   "titoloEn": "Lebanon: mandate of UNIFIL peacekeepers ends after 48 years",
+   "testoEn": "The mandate of UNIFIL, the UN mission in southern Lebanon, expired on 31 December after 48 years. The force was created in 1978 and now has about 7,500 troops from 45 countries, plus nearly 800 civilians. Italy, Indonesia and Spain are among the largest contributors. The soldiers will not leave their bases at once: the withdrawal starts on 1 January 2027, in coordination with the Lebanese army, and should be completed by 31 December. In the meantime the mission keeps limited duties. By 31 March the Security Council is expected to decide what support to give Lebanon after the departure. A possible European mission to train Lebanese forces is also under discussion.",
+   "fonte": "Hürriyet Daily News",
+   "link": "https://www.hurriyetdailynews.com/un-peacekeeping-force-mandate-ends-after-48-years-in-lebanon-231251",
    "foto": "onu",
    "linguaFonte": "en"
+  },
+  {
+   "categoria": "Mondo",
+   "data": "2026-12-31",
+   "titolo": "Iran, Trump: nessun nuovo attacco è imminente",
+   "testo": "Il presidente americano Donald Trump ha detto il 31 dicembre che non c'è nulla di imminente contro l'Iran, ma ha accusato Teheran di comportarsi male e non ha voluto dire se prepari nuovi attacchi. Il giorno prima aveva discusso con i suoi consiglieri per la sicurezza una possibile ripresa delle operazioni, ferme da mesi. Nella notte i media iraniani avevano parlato di esplosioni vicino a Bandar Abbas e sull'isola di Qeshm. Responsabili militari americani hanno negato di avere colpito l'Iran, e la causa non è stata verificata. Il ministro degli Esteri iraniano Abbas Araghchi ha promesso una risposta immediata a ogni aggressione. La guerra è cominciata il 28 febbraio 2026. A dicembre, secondo un centro marittimo regionale, sono state colpite 22 navi.",
+   "titoloSq": "Iran, Trump: asnjë sulm i ri nuk është i afërt",
+   "testoSq": "Presidenti amerikan Donald Trump tha më 31 dhjetor se nuk ka asgjë të afërt kundër Iranit, por e akuzoi Teheranin për sjellje të keqe dhe nuk pranoi të thotë nëse po përgatit sulme të reja. Një ditë më parë ai kishte diskutuar me këshilltarët e sigurisë rifillimin e mundshëm të operacioneve, të ndërprera prej muajsh. Gjatë natës mediat iraniane kishin folur për shpërthime pranë Bandar Abasit dhe në ishullin Keshm. Zyrtarë ushtarakë amerikanë mohuan se kishin goditur Iranin, ndërsa shkaku nuk është verifikuar. Ministri i Jashtëm iranian, Abbas Araghchi, premtoi përgjigje të menjëhershme ndaj çdo agresioni. Lufta nisi më 28 shkurt 2026. Në dhjetor, sipas një qendre detare rajonale, u goditën 22 anije.",
+   "titoloEn": "Iran: Trump says no new strike is imminent",
+   "testoEn": "US President Donald Trump said on 31 December that nothing was imminent against Iran, but he accused Tehran of misbehaving and would not say whether he was preparing new strikes. The day before, he had discussed with his security advisers a possible return to operations that have been paused for months. Overnight, Iranian media had reported explosions near Bandar Abbas and on Qeshm Island. US military officials denied striking Iran, and the cause has not been verified. Iranian Foreign Minister Abbas Araghchi promised an immediate response to any aggression. The war began on 28 February 2026. In December, according to a regional maritime centre, 22 ships were hit.",
+   "fonte": "The Defense Post",
+   "link": "https://thedefensepost.com/2026/12/31/trump-says-no-new-iran-strike-is-imminent/",
+   "foto": "casa-bianca",
+   "linguaFonte": "en"
+  },
+  {
+   "categoria": "Kosovo",
+   "data": "2026-12-31",
+   "titolo": "Polizia del Kosovo, nel 2026 arrestate 1.738 persone",
+   "testo": "Nel 2026 la polizia del Kosovo ha arrestato 1.738 persone in indagini su criminalità organizzata, corruzione, droga, terrorismo e altri reati gravi. Tra loro ci sono 182 funzionari pubblici. Lo dicono i dati provvisori diffusi il 31 dicembre. Gli agenti hanno seguito 1.678 casi, compiuto 430 operazioni e, secondo il bilancio, smantellato 40 gruppi criminali. Alle procure sono arrivate 1.067 denunce contro 2.492 sospettati. Gli incidenti stradali sono scesi del 9,84% rispetto al 2025, con meno vittime. Alle frontiere sono stati registrati quasi 32,9 milioni di passaggi e 4.475 persone non sono state fatte entrare. Il rapporto completo è atteso nella prima parte del 2027.",
+   "titoloSq": "Policia e Kosovës, 1.738 të arrestuar gjatë vitit 2026",
+   "testoSq": "Gjatë vitit 2026 Policia e Kosovës arrestoi 1.738 persona në hetime për krim të organizuar, korrupsion, drogë, terrorizëm dhe krime të tjera të rënda. Mes tyre janë 182 zyrtarë publikë. Kështu thonë të dhënat paraprake të publikuara më 31 dhjetor. Policia trajtoi 1.678 raste, kreu 430 operacione dhe, sipas bilancit, shkatërroi 40 grupe kriminale. Në prokurori u dërguan 1.067 kallëzime penale kundër 2.492 të dyshuarve. Aksidentet rrugore u ulën me 9,84% krahasuar me vitin 2025, me më pak viktima. Në kufi u regjistruan gati 32,9 milionë kalime dhe 4.475 personave iu refuzua hyrja. Raporti i plotë pritet në pjesën e parë të vitit 2027.",
+   "titoloEn": "Kosovo police made 1,738 arrests in 2026",
+   "testoEn": "Kosovo police arrested 1,738 people in 2026 in investigations into organised crime, corruption, drugs, terrorism and other serious offences. They include 182 public officials. The figures come from preliminary data released on 31 December. Officers handled 1,678 cases, carried out 430 operations and, according to the review, broke up 40 criminal groups. Prosecutors received 1,067 criminal complaints against 2,492 suspects. Road accidents fell by 9.84% compared with 2025, with fewer deaths. Almost 32.9 million border crossings were recorded, and 4,475 people were refused entry. The full report is expected in the first part of 2027.",
+   "fonte": "Dukagjini",
+   "link": "https://www.dukagjini.com/sq/2026/12/bilanci-policise-vitin-2026-40-grupe-kriminale-shkaterruara-182-zyrtare-publike-arrestuar/",
+   "foto": "polizia-kosovo"
+  },
+  {
+   "categoria": "Tecnologia",
+   "data": "2026-12-31",
+   "titolo": "Stati Uniti, in vigore il divieto sulle auto legate alla Cina",
+   "testo": "Dal 1° gennaio 2027 gli Stati Uniti vietano di importare, produrre e vendere auto legate a Cina, Russia, Iran e Corea del Nord. La legge, firmata da Donald Trump il 30 dicembre, riguarda anche i programmi e i componenti che collegano i veicoli alla rete. Il divieto dura almeno 15 anni e può essere prolungato di cinque in cinque. Per ogni violazione la multa è di almeno 1,5 milioni di dollari. La Camera aveva approvato il testo con 405 voti contro 7. Pechino si è detta fortemente contraria. L'effetto immediato sul mercato è limitato, perché BYD, NIO, XPeng e Li Auto non vendono automobili negli Stati Uniti. Polestar aveva già annunciato lo stop alle vendite di vetture nuove.",
+   "titoloSq": "SHBA, hyn në fuqi ndalimi i makinave të lidhura me Kinën",
+   "testoSq": "Nga 1 janari 2027, Shtetet e Bashkuara ndalojnë importin, prodhimin dhe shitjen e makinave të lidhura me Kinën, Rusinë, Iranin dhe Korenë e Veriut. Ligji, i nënshkruar nga Donald Trump më 30 dhjetor, përfshin edhe programet dhe pjesët që i lidhin automjetet me rrjetin. Ndalimi zgjat të paktën 15 vjet dhe mund të shtyhet me nga pesë vjet. Për çdo shkelje gjoba është të paktën 1,5 milion dollarë. Dhoma e Përfaqësuesve e kishte miratuar tekstin me 405 vota kundër 7. Pekini u shpreh ashpër kundër. Ndikimi i menjëhershëm në treg është i kufizuar, sepse BYD, NIO, XPeng dhe Li Auto nuk shesin makina në SHBA. Polestar e kishte njoftuar tashmë ndalimin e shitjes së makinave të reja.",
+   "titoloEn": "US ban on China-linked cars takes effect",
+   "testoEn": "From 1 January 2027 the United States bans the import, manufacture and sale of cars linked to China, Russia, Iran and North Korea. The law, signed by Donald Trump on 30 December, also covers the software and components that connect vehicles to the network. The ban lasts at least 15 years and can be extended five years at a time. Each violation carries a fine of at least 1.5 million dollars. The House had passed the text by 405 votes to 7. Beijing said it was firmly opposed. The immediate market effect is limited, because BYD, NIO, XPeng and Li Auto sell no passenger cars in the United States. Polestar had already announced an end to new car sales there.",
+   "fonte": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
+   "foto": "traffico",
+   "linguaFonte": "en"
+  },
+  {
+   "categoria": "Salute",
+   "data": "2026-12-31",
+   "titolo": "Arresto cardiaco, in pochi chiamano i soccorsi ai primi sintomi",
+   "testo": "Meno di una persona su quattro chiama i soccorsi quando avverte i sintomi che precedono un arresto cardiaco. È il risultato di uno studio del Cedars-Sinai di Los Angeles, uscito sulla rivista Circulation, basato su interviste a 284 sopravvissuti. In 168 avevano avuto sintomi quel giorno, ma solo 40 avevano telefonato al 911, il numero americano per le emergenze. I segnali più comuni erano debolezza o stanchezza, dolore al petto e capogiri. Tra chi ha spiegato il ritardo, più della metà non aveva capito la gravità della situazione. La ricerca ha un limite: si basa sui ricordi di chi è sopravvissuto. Gli autori chiedono più informazione e nuovi sistemi per riconoscere prima le persone a rischio.",
+   "titoloSq": "Arresti kardiak, pak veta e thërrasin ndihmën në shenjat e para",
+   "testoSq": "Më pak se një në katër persona e thërret ndihmën e shpejtë kur ndien simptomat që i paraprijnë arrestit kardiak. Këtë tregon një studim i Cedars-Sinai në Los Anxhelos, i botuar në revistën Circulation dhe i mbështetur në intervista me 284 të mbijetuar. Prej tyre, 168 kishin pasur simptoma atë ditë, por vetëm 40 kishin telefonuar në 911, numrin amerikan të urgjencës. Shenjat më të shpeshta ishin dobësia ose lodhja, dhimbja në gjoks dhe marramendja. Nga ata që e shpjeguan vonesën, më shumë se gjysma nuk e kishin kuptuar rrezikun. Studimi ka një kufizim: mbështetet në kujtimet e atyre që mbijetuan. Autorët kërkojnë më shumë informim dhe sisteme të reja për t'i dalluar më herët personat në rrezik.",
+   "titoloEn": "Cardiac arrest: few people call for help at the first symptoms",
+   "testoEn": "Fewer than one in four people call the emergency services when they feel the symptoms that precede a cardiac arrest. That is the finding of a study by Cedars-Sinai in Los Angeles, published in the journal Circulation and based on interviews with 284 survivors. Of these, 168 had symptoms that day, but only 40 had called 911, the US emergency number. The most common signs were weakness or fatigue, chest pain and dizziness. Among those who explained the delay, more than half had not realised how serious the situation was. The research has a limit: it relies on the memories of people who survived. The authors call for more information and new systems to identify people at risk earlier.",
+   "fonte": "Fox News",
+   "link": "https://www.foxnews.com/health/sudden-cardiac-arrest-symptoms-missed-most-people-doctors-warn",
+   "foto": "soccorsi",
+   "linguaFonte": "en"
+  },
+  {
+   "categoria": "Scienza",
+   "data": "2026-12-30",
+   "titolo": "Il cielo del 2027: ad agosto l'eclissi totale di oltre sei minuti",
+   "testo": "L'appuntamento astronomico più atteso del 2027 è l'eclissi totale di Sole del 2 agosto. La fascia di totalità attraverserà la punta della Spagna, il Nord Africa e il Medio Oriente. Vicino a Luxor, in Egitto, il buio durerà fino a 6 minuti e 23 secondi: è la seconda durata più lunga del secolo, dopo quella del 2009, che passò soprattutto sugli oceani. Per una totalità più lunga bisognerà aspettare il 2114. Lo ricorda lo Smithsonian Magazine nel suo calendario dell'anno. Il 22 gennaio ci sarà una superluna e il 19 febbraio Marte sarà al massimo della luminosità. Le Perseidi torneranno il 12 e 13 agosto, le Geminidi il 13 e 14 dicembre, ma con il disturbo della Luna.",
+   "titoloSq": "Qielli i vitit 2027: në gusht eklipsi i plotë mbi gjashtë minuta",
+   "testoSq": "Ngjarja astronomike më e pritur e vitit 2027 është eklipsi i plotë i Diellit më 2 gusht. Brezi i errësimit të plotë do të kalojë mbi skajin e Spanjës, Afrikën e Veriut dhe Lindjen e Mesme. Pranë Luksorit, në Egjipt, errësira do të zgjasë deri në 6 minuta e 23 sekonda: është kohëzgjatja e dytë më e madhe e shekullit, pas asaj të vitit 2009, që kaloi kryesisht mbi oqeane. Për një errësim më të gjatë duhet pritur viti 2114. Këtë e kujton Smithsonian Magazine në kalendarin e vitit. Më 22 janar do të ketë superhënë, ndërsa më 19 shkurt Marsi do të jetë më i ndritshëm. Perseidet kthehen më 12 dhe 13 gusht, Geminidet më 13 dhe 14 dhjetor, por Hëna do ta vështirësojë pamjen.",
+   "titoloEn": "The sky in 2027: a total eclipse of over six minutes in August",
+   "testoEn": "The most awaited astronomical event of 2027 is the total solar eclipse of 2 August. The path of totality will cross the tip of Spain, North Africa and the Middle East. Near Luxor, in Egypt, darkness will last up to 6 minutes and 23 seconds: the second-longest duration of the century, after the 2009 eclipse, which passed mostly over oceans. A longer totality will not come until 2114. Smithsonian Magazine lists the event in its calendar for the year. There will be a supermoon on 22 January, and on 19 February Mars will be at its brightest. The Perseids return on 12 and 13 August and the Geminids on 13 and 14 December, though moonlight will interfere.",
+   "fonte": "Smithsonian Magazine",
+   "link": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+   "foto": "spazio",
+   "linguaFonte": "en"
+  },
+  {
+   "categoria": "Sport",
+   "data": "2026-12-30",
+   "titolo": "Premier League, l'Arsenal chiude l'anno con sei punti di vantaggio",
+   "testo": "L'Arsenal ha vinto 2-1 in rimonta sul campo del Fulham e chiude il 2026 in testa alla Premier League. Dopo 18 partite ha 41 punti, sei più del Manchester City. Il Fulham era passato in vantaggio al 12° minuto con Calvin Bassey. Piero Hincapié ha pareggiato al 20° su passaggio di Noni Madueke. Il gol decisivo è arrivato al 41°: il portiere David Raya ha lanciato il pallone con le mani quasi fino a metà campo, Kai Havertz lo ha servito a Christos Tzolis, che ha segnato. L'Arsenal aveva pareggiato cinque delle sette partite precedenti. Per il Fulham la situazione resta difficile: è terzultimo con 13 punti e non vince da dieci giornate.",
+   "titoloSq": "Premier League, Arsenali e mbyll vitin me gjashtë pikë epërsi",
+   "testoSq": "Arsenali fitoi 2-1 me përmbysje në fushën e Fulhamit dhe e mbyll vitin 2026 në krye të Premier League. Pas 18 ndeshjeve ka 41 pikë, gjashtë më shumë se Manchester City. Fulhami kishte kaluar në epërsi në minutën e 12-të me Calvin Bassey. Piero Hincapié barazoi në minutën e 20-të pas pasimit të Noni Madueke. Goli vendimtar erdhi në minutën e 41-të: portieri David Raya e hodhi topin me dorë gati deri në mes të fushës, Kai Havertz ia kaloi Christos Tzolis, i cili shënoi. Arsenali kishte barazuar pesë nga shtatë ndeshjet e mëparshme. Për Fulhamin gjendja mbetet e vështirë: është i treti nga fundi me 13 pikë dhe nuk ka fituar prej dhjetë javësh kampionati.",
+   "titoloEn": "Premier League: Arsenal end the year six points clear",
+   "testoEn": "Arsenal came from behind to win 2-1 at Fulham and end 2026 at the top of the Premier League. After 18 matches they have 41 points, six more than Manchester City. Fulham had gone ahead in the 12th minute through Calvin Bassey. Piero Hincapié equalised in the 20th from a Noni Madueke pass. The winner came in the 41st: goalkeeper David Raya threw the ball almost to the halfway line, and Kai Havertz passed it to Christos Tzolis, who scored. Arsenal had drawn five of their previous seven matches. Fulham remain in trouble: they are third from bottom with 13 points and have not won in ten league games.",
+   "fonte": "ESPN",
+   "link": "https://www.espn.com/soccer/report/_/gameId/401879191",
+   "foto": "calcio",
+   "linguaFonte": "en"
+  },
+  {
+   "categoria": "Cultura",
+   "data": "2026-12-18",
+   "titolo": "Kosovo, consegnati oltre 30 premi nazionali per arte e cultura",
+   "testo": "Il ministero della Cultura del Kosovo ha consegnato il 17 dicembre a Pristina i premi nazionali del 2026 per arte e cultura. Per la prima volta sono stati assegnati tutti nello stesso giorno: sono più di 30, tra letteratura, teatro, cinema, musica, arti visive e danza. Tra i riconoscimenti alla carriera ci sono quelli a Isak Shema per la letteratura, a Nebi Islami per il teatro e a Melihate Qena per il cinema. Sheqerije Buqaj è stata premiata come migliore attrice per il film «Hana», Aziz Mustafa per la prosa e Doruntina Basha per il dramma «Sytë e Ujkut». Chi riceve un premio alla carriera ottiene 10.000 euro, gli altri vincitori 5.000.",
+   "titoloSq": "Kosovë, ndahen mbi 30 çmime kombëtare për artin dhe kulturën",
+   "testoSq": "Ministria e Kulturës e Kosovës ndau më 17 dhjetor në Prishtinë çmimet kombëtare të vitit 2026 për artin dhe kulturën. Për herë të parë u ndanë të gjitha në të njëjtën ditë: janë mbi 30, për letërsi, teatër, film, muzikë, arte pamore dhe vallëzim. Ndër çmimet për arritje jetësore janë ato për Isak Shemën në letërsi, Nebi Islamin në teatër dhe Melihate Qenën në film. Sheqerije Buqaj u nderua për aktrimin më të mirë në filmin «Hana», Aziz Mustafa për prozën dhe Doruntina Basha për dramën «Sytë e Ujkut». Fituesit e çmimeve për arritje jetësore marrin 10.000 euro, të tjerët 5.000.",
+   "titoloEn": "Kosovo hands out more than 30 national arts and culture awards",
+   "testoEn": "Kosovo's Ministry of Culture presented the 2026 national awards for arts and culture in Pristina on 17 December. For the first time they were all handed out on the same day: there are more than 30, covering literature, theatre, film, music, visual arts and dance. Lifetime achievement awards went to, among others, Isak Shema for literature, Nebi Islami for theatre and Melihate Qena for film. Sheqerije Buqaj was honoured for best acting in the film \"Hana\", Aziz Mustafa for prose and Doruntina Basha for the play \"Sytë e Ujkut\". Lifetime achievement winners receive 10,000 euros, the other winners 5,000.",
+   "fonte": "Kallxo",
+   "link": "https://kallxo.com/kulture/ndahen-cmimeve-vjetore-per-artin-dhe-kulturen-per-vitin-2026-nderohen-doajenet-e-kultures-shqiptare/",
+   "foto": "libri"
   }
  ],
  "togli": [],
  "traduzioni": {
-  "https://javanews.al/pershkallezohet-protesta-para-kryeministrise-fishekzjarre-drejt-godines-policia-nderhyn-me-uje-me-presion/": {
-   "titoloEn": "Tirana, tension at New Year's Eve protest",
-   "testoEn": "The anti-government protest on New Year's Eve in Tirana saw moments of tension in front of the prime minister's office. Demonstrators had gathered in Skanderbeg Square, where other citizens were celebrating the arrival of 2027, and police had formed a cordon to keep the two groups apart. After midnight the march moved towards the prime minister's office. Some participants threw fireworks and police responded with a vehicle spraying water. The director of Tirana police, Oliger Torba, said seven people had been taken to the police station. According to Albanian media, six people were injured by pyrotechnic devices. Police stepped in to disperse the crowd and clear the boulevard in front of the building."
+  "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254": {
+   "titoloEn": "Indian Kashmir: avalanche hits village, at least 65 dead",
+   "testoEn": "At least 65 people have died in Indian-administered Kashmir, where an avalanche buried the village of GG Sheikh in the Gurez valley. According to federal minister Jitendra Singh, the avalanche probably struck two or three days before the news got out, and many people are still missing. The village had been cut off for days after the heaviest snowfall in decades. The alarm was raised when some residents reached an area with phone coverage. The army and emergency teams are taking part in the rescue. Flights were suspended for a time because landings could have triggered further avalanches. The area lies at about 2,400 metres, 200 kilometres from Srinagar."
+  },
+  "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold": {
+   "titoloEn": "Russia and Ukraine trade accusations over New Year truce",
+   "testoEn": "The New Year truce between Russia and Ukraine, brokered by the United States, largely held overnight, but each side accuses the other of violating it. Ukraine's General Staff reports six civilians killed and 15 injured since the ceasefire began. According to Kharkiv mayor Igor Terekhov, Russian drones struck the city twice and killed a child. On Thursday the two countries exchanged 350 prisoners each, after the same number the day before: 1,400 in total in a week. The commander of the Ukrainian army, Mykhailo Drapaty, said the country enters 2027 without illusions. According to an AFP analysis, Russian forces gained less than 70 square kilometres in 2026, the smallest annual advance since the 2022 invasion."
+  },
+  "https://zoom.al/viti-i-ri-kosove-2027-fishekzjarre-te-lenduar/": {
+   "titoloEn": "Pristina: ten injured taken to hospital on New Year's night",
+   "testoEn": "Ten people arrived after midnight at the emergency department of the University Clinical Centre in Pristina. Nine had been injured by fireworks and one by a stray bullet. The figures were given by the director of the emergency clinic, Naser Syla. Of those hurt by fireworks, one has more serious injuries; the other eight had minor wounds and were treated and sent home. The person hit by the bullet is also out of danger. According to Syla, the evening had been calm until the celebrations began, then the number of patients rose. The data cover only this hospital and are not a final count for the whole of Kosovo. The period in which fireworks are allowed ends on 2 January."
+  },
+  "https://www.korcaboom.com/sq/post/taksat-e-reja-t%C3%AB-makinave-2027-%C3%A7far%C3%AB-ndryshon-nga-1-janari-dhe-shembujt-si-llogaritet-paguajn%C3%AB-edh": {
+   "titoloEn": "Albania: car taxes change from 1 January",
+   "testoEn": "From 1 January 2027 the annual tax on used cars changes in Albania. The reform abolishes the circulation tax of 27 lek per litre that was paid on fuel and raises the annual amount instead. The calculation multiplies engine size by a coefficient linked to the vehicle's age and by a fixed rate. For diesels up to 2,000 cubic centimetres the rate goes from 12.5 to 25 lek, for petrol cars from 10 to 20 lek. Electric cars, exempt until now, will also pay, at 15,000 lek a year, as will cars less than three years old. Those who paid the tax before 1 January remain covered for 365 days and move to the new rates at the next renewal."
+  },
+  "https://skyweb.al/2026/12/25/nga-100-leke-ne-100-83-apo-ne-110-tvsh-ja-21-mund-te-sjelle-rritje-ekstra-cmimesh-rreziku-i-rrumbullakosjes/": {
+   "titoloEn": "Albania: VAT rises to 21% from 1 January",
+   "testoEn": "From 1 January 2027 the standard VAT rate in Albania goes from 20% to 21%. If shops pass on only the tax increase, prices rise by about 0.83%: a product costing 100 lek would cost 100.83. The risk lies in rounding, because taking that price to 110 lek means a 10% increase. For basic foods, by contrast, VAT falls from 20% to 6%, with price checks and fines of up to 2 million lek for those who do not apply the cut. No similar check is planned for products moving to 21%. VAT on hotels also rises, from 6% to 10%."
+  },
+  "https://shqiptarja.com/lajm/bilanci-i-2026es-rama-ne-konference-me-gazetaret": {
+   "titoloEn": "Rama rules out resigning; no candidate yet for Tirana",
+   "testoEn": "At his end-of-year press conference, Prime Minister Edi Rama said he will never consider resigning, even if the Socialists were to lose the local elections of 9 May. There is still no name for the capital: the candidate will be chosen by the Socialist Party, which Rama says will win. The prime minister named Albania's entry into the European Union in 2030 as the main goal and wants to complete the negotiating commitments by the end of 2027. On the Tirana protests, he accused Iran and Russia of fuelling the violence and spoke of 300 million euros in damage over three months. The demonstrators are calling for him to step down."
+  },
+  "https://www.dukagjini.com/sq/2026/12/pacolli-2026-ten-rrenuam-41-objekte-ilegale-liqenet-radoniqit-ujmanit/": {
+   "titoloEn": "Kosovo: 41 unpermitted buildings demolished on two lakes",
+   "testoEn": "In 2026, 41 buildings without permits were demolished on the shores of two lakes in Kosovo: 36 at Ujman and five at Radoniq. Environment Minister Fitore Pacolli said so on 31 December, presenting the year's results. Work at Ujman will continue until the area is clear, and a plan is also ready for Lake Batllava. The environmental inspectorate issued 86 fines and, with 89 decisions, halted the activity of operators without environmental or water permits. Since March, building has been banned in the most strictly protected zones of the Bjeshkët e Nemuna and Sharri national parks. The revision of the law on the parks should be completed in the first part of 2027."
+  },
+  "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20216355/": {
+   "titoloEn": "California: New Year storm brings evacuation orders",
+   "testoEn": "A powerful storm is hitting southern California around New Year. In Camarillo Heights a mudflow that began on the morning of 31 December led to an evacuation order for 14 homes. The area had been burned by a fire in November 2024, and evacuation warnings also remain in force in other fire-hit parts of Los Angeles County. A tornado passed through Altadena, with winds estimated at up to about 130 kilometres an hour. For Los Angeles County, forecasts pointed to a total of 8 to 25 centimetres of rain. The Rose Parade in Pasadena, planned for New Year's Day, was moved to 2 January. Trains between Los Angeles and San Luis Obispo were cancelled, and flights were also delayed."
+  },
+  "https://www.epokaere.com/kuvendi-i-kosoves-ne-vitin-2026-krize-politike-zgjedhje-te-parakohshme-perplasje-parlamentare-dhe-zgjedhja-e-presidentes/": {
+   "titoloEn": "Kosovo's parliament in 2026: a crisis and a new president",
+   "testoEn": "For Kosovo's parliament, 2026 was a year of political crisis that closed with the election of a new president of the Republic. A review published by Epoka e Re retraces it. The parties could not agree on a head of state and the assembly was dissolved on 28 April. Early elections were held on 7 June. In September Albulena Haxhiu was confirmed as speaker and Albin Kurti's government was formed. Justina Shiroka Pula was elected president in the session that began on 6 October, with 81 votes according to the newspaper. The tenth legislature, according to the same review, examined 46 bills and passed 35 of them, including 24 ratifications of international agreements."
+  },
+  "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639": {
+   "titoloEn": "China: three MERS cases with no known origin",
+   "testoEn": "On 31 December the World Health Organization updated its data on the three confirmed MERS cases in Urumqi, in China's Xinjiang region. One of the people affected, a woman over 70, died on 2 December. They are the first locally acquired cases reported in China: the only previous one, in 2015, had arrived from South Korea. The origin of the infection is not yet known. Among the 367 contacts followed, no secondary cases have been reported, although one relative without symptoms tested positive for antibodies and checks are under way. The virus is very similar to one found in camels in Kazakhstan in 2025, but for the WHO this is not enough to prove a link. The global risk is still assessed as moderate."
+  },
+  "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html": {
+   "titoloEn": "Google: code of two Gemini models copied",
+   "testoEn": "Alphabet, Google's parent company, has disclosed that an intruder stole the code of versions of two of its artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. The access took place on 24 and 25 December in a cloud test environment, exploiting a weakness linked to an employee's credentials. Google says it has blocked the intrusion and has no sign of changes to the models or of access to customer and user data. The company is working with law enforcement. The news emerged from a filing with the US stock market regulator, and Alphabet shares lost 1.6%."
+  },
+  "https://earthsky.org/space/organic-molecule-found-on-titan-methanimine-prebiotic-molecule/": {
+   "titoloEn": "Titan: molecule linked to the chemistry of life found",
+   "testoEn": "Methanimine has been identified with certainty for the first time in the atmosphere of Titan, Saturn's large moon. It is a molecule that can take part in forming compounds such as glycine, an amino acid, and adenine. The discovery was made by a group led by Alexander Thelen of Caltech, using observations from the ALMA radio telescope in Chile. The Cassini probe had provided only indirect hints. The study appeared on 14 December in The Astrophysical Journal Letters. The result does not show that there is life on Titan, and neither glycine nor adenine has been detected. NASA's Dragonfly mission is due to reach the moon in the 2030s."
   }
  }
 }
